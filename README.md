@@ -18,5 +18,5 @@ I'm a hybrid web developer with over 3 years of experience crafting digital expe
 ---
 
 * **Framer Components:** [framer.com/@theadidev](https://www.framer.com/@theadidev/)
-* **LinkedIn:** [https://www.linkedin.com/in/adipanchal/]
+* **LinkedIn:** https://www.linkedin.com/in/adipanchal/
 * **Email:** [adipanchal443@gmail.com](mailto:your-adipanchal443@gmail.com).
