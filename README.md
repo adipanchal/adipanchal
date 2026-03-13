@@ -10,7 +10,7 @@ I'm a hybrid web developer with over 3 years of experience crafting digital expe
 * **Desktop Applications:** Building custom macOS utility applications, including screen-mirroring and time-tracking tools tailored for workflows.
 * **Mobile Apps:** Developing native Android applications using Java.
 * **Automation:** Writing robust Python scripts to automate complex web interactions, system logins, and daily operational workflows.
-* 
+
 ### Tech Stack & Tools
 * **Platforms:** Webflow, Framer, WordPress, Shopify
 * **Languages:** HTML/CSS, JavaScript, Android(Java), Python, React
