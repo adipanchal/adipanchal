@@ -1,15 +1,22 @@
-# Hey there, I'm Aditya Panchal! 👋
+# Hi there, I'm Aditya 👋
 
-I'm passionate about creating beautiful designs and engaging user experiences. Here's a bit about me:
+**Hybrid Web Developer**
 
-- 💻 I develop websites using WordPress with the help of Elementor Page Builder.
-- 🎲 I also develop Android App with java. 
-- 🌟 Skilled in front-end development with HTML, CSS, and JavaScript.
-- 🎨 I like Adobe Illustrator, Photoshop and Figma for design and After Effects, Premiere Pro for video editing.
-- 🚀 Currently exploring new technologies and seeking exciting projects to work on.
+I'm a hybrid web developer with over 3 years of experience crafting digital experiences. I specialize in building robust, visually engaging websites using no-code/low-code platforms, alongside developing custom software and mobile applications.
+
+### What I Build
+* **Web Development:** Designing and developing custom websites and premium templates for clients and creative agencies.
+* **Framer Components:** Creating high-quality, reusable interactive components for the Framer ecosystem.
+* **Desktop Applications:** Building custom macOS utility applications, including screen-mirroring and time-tracking tools tailored for workflows.
+* **Mobile Apps:** Developing native Android applications using Java.
+* **Automation:** Writing robust Python scripts to automate complex web interactions, system logins, and daily operational workflows.
+* 
+### Tech Stack & Tools
+* **Platforms:** Webflow, Framer, WordPress, Shopify
+* **Languages:** HTML/CSS, JavaScript, Android(Java), Python, React
+
+---
 
 ## Get in Touch
 
 You can reach me at [adipanchal443@gmail.com](mailto:your-adipanchal443@gmail.com).
-
-Looking forward to connecting with you! 😊
